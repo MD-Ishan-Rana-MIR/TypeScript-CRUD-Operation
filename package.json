@@ -16,6 +16,7 @@
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.10.0",
     "mongoose": "^8.8.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.9.16",
     "nodemailer-smtp-transport": "^2.7.4",
     "xss-clean": "^0.1.4"
@@ -31,8 +32,8 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.ts",
-    "dev": "nodemon index.ts"
+    "start": "node init && node index.ts",
+    "dev": "node init && nodemon index.ts"
   },
   "keywords": [],
   "author": "",
